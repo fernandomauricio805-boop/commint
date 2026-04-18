@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Portfólio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+    }
+    header {
+      background: #1e293b;
+      padding: 20px;
+    }
+    h1 {
+      margin: 0;
+    }
+    section {
+      padding: 40px;
+    }
+    .card {
+      background: #1e293b;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 500px;
+    }
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Meu Nome</h1>
+  <p>Bem-vindo ao meu site 🚀</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Sobre mim</h2>
+    <p>Escreva aqui algo sobre você.</p>
+  </div>
+
+  <div class="card">
+    <h2>Projetos</h2>
+    <p>Adicione links dos seus projetos.</p>
+  </div>
+
+  <div class="card">
+    <h2>Contato</h2>
+    <p>Email: seuemail@email.com</p>
+  </div>
+</section>
+
+</body>
+</html>
